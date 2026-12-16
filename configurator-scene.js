@@ -106,7 +106,7 @@ const adultPoints = {
   female: [[710,410],[728,334],[859,213],[860,611],[849,463],[855,725],[769,527]]
 };
 const model = document.querySelector('.anatomy');
-// Подсветка заранее собрана для каждого профиля и зоны: light/<профиль>-<зона>.webp.
+// Подсветка заранее собрана для каждого профиля и зоны: light/<профиль>-<зона>.webp?v=c8a0697b3978a6d0.
 const lights = window.LIMB_LIGHTS;
 const lightLayers = [...model.querySelectorAll('.zone-light')];
 let lightIndex = 0;  // какой из двух слоев показан
@@ -119,13 +119,13 @@ function showLight(profile, zone, animate){
     const box = lights[profile][zone];
     Object.assign(next.style, {left: box.x / lights.w * 100 + '%', top: box.y / lights.h * 100 + '%',
       width: box.w / lights.w * 100 + '%', height: box.h / lights.h * 100 + '%'});
-    next.src = `${art}light/${profile}-${zone}.webp`;
+    next.src = `${art}light/${profile}-${zone}.webp?v=c8a0697b3978a6d0`;
     next.classList.add('is-on');
   }
   if (!animate) { next.getBoundingClientRect(); next.style.transition = ''; }
 }
 function preloadLights(profile){
-  if (lights[profile]) ZONES.forEach(zone => { new Image().src = `${art}light/${profile}-${zone.id}.webp`; });
+  if (lights[profile]) ZONES.forEach(zone => { new Image().src = `${art}light/${profile}-${zone.id}.webp?v=c8a0697b3978a6d0`; });
 }
 const markers = document.querySelector('#markers');
 const labels = document.querySelector('#zone-labels');
@@ -148,7 +148,7 @@ function choose(id,index){
 ZONES.forEach((zone,i)=>{
   const button=document.createElement('button');
   button.className='zlabel';
-  button.innerHTML=`<img alt="" src="${art}zone-${i}.webp"><span>${zone.name}</span>`;
+  button.innerHTML=`<img alt="" src="${art}zone-${i}.webp?v=c8a0697b3978a6d0"><span>${zone.name}</span>`;
   button.onclick=()=>choose(zone.id,i);
   labels.append(button);
 });
@@ -164,10 +164,10 @@ pointZones.forEach((zone,i)=>{
 });
 function render(){
   const adult=Boolean(adultPoints[profile]);
-  model.style.setProperty('--figure-image',adult?`url(${art}${profile}.webp)`:'none');
+  model.style.setProperty('--figure-image',adult?`url(${art}${profile}.webp?v=c8a0697b3978a6d0)`:'none');
   showLight(profile, selected, rendered);
   rendered=true;
-  model.style.setProperty('--figure-mask',adultPoints[profile]?`url(${art}${profile}-mask.webp)`:'none');
+  model.style.setProperty('--figure-mask',adultPoints[profile]?`url(${art}${profile}-mask.webp?v=c8a0697b3978a6d0)`:'none');
   document.querySelector('#figure').innerHTML=adultPoints[profile]?'':figureSVG(profile);
   points().forEach(([x,y],i)=>{
     const button=markers.children[i];
@@ -187,7 +187,7 @@ function render(){
   document.querySelectorAll('.zc-facts .fact').forEach((el,i)=>{el.lastChild.textContent=facts[i]});
   const shin = selected === 'golen';
   const preview = document.createElement('img');
-  preview.src = `${art}${shin ? 'shin' : selected}.webp`;
+  preview.src = `${art}${shin ? 'shin' : selected}.webp?v=c8a0697b3978a6d0`;
   preview.alt = selected === 'bedro' ? 'Коленный модуль для протеза бедра' : `Пример протеза ${zone.word}`;
   if (!shin) preview.className = 'product-render';
   document.querySelector('#zc-proto').replaceChildren(preview);
@@ -197,7 +197,7 @@ function render(){
 }
 document.querySelector('.stage').insertAdjacentHTML('afterbegin','<svg class="leader" aria-hidden="true" viewBox="0 0 1672 941"><polyline id="leader" fill="none" stroke="white" stroke-width="1"/></svg>');
 for(const button of document.querySelectorAll('.sw-btn'))button.onclick=()=>{profile=button.dataset.type;render()};
-for(const [i,el] of [...document.querySelectorAll('.svc')].entries()) el.style.setProperty('--icon',`url(${art}icon-${i+4}.webp)`);
+for(const [i,el] of [...document.querySelectorAll('.svc')].entries()) el.style.setProperty('--icon',`url(${art}icon-${i+4}.webp?v=c8a0697b3978a6d0)`);
 document.querySelector('#btn-start').onclick=()=>labels.children[ZONES.findIndex(z=>z.id===selected)].focus();
 for(const el of document.querySelectorAll('.header-cta,.btn-ghost,#zc-cta,a[href="#consult"]')) el.onclick=e=>{
   e.preventDefault();document.querySelector('#summary').textContent=`${profiles[profile]}\u00A0·\u00A0${ZONES.find(z=>z.id===selected).name}`;dialog.showModal();
