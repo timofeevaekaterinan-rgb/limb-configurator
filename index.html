@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:,">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-latin.woff2" crossorigin>
+<title>LIMB – конфигуратор протезирования</title>
+<link rel="stylesheet" href="configurator-scene.css">
+</head>
+<body>
+<div class="screen">
+
+  <!-- шапка -->
+  <header class="header">
+    <div class="brand"><img src="assets/configurator/logo.webp" alt="Limb – клиника протезирования"></div>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#about">О клинике</a><a href="#stage">Протезы</a><a href="#rehab">Реабилитация</a><a href="#tech">Технологии</a><a href="#consult">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#">Записаться на консультацию
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </header>
+
+  <!-- основная область -->
+  <main class="main">
+
+    <!-- левая колонка -->
+    <section id="about" class="col-left" aria-label="О клинике">
+      <h1 class="h1">Высокотехнологичное<br><span class="accent">протезирование</span><br>нового&nbsp;уровня</h1>
+      <p class="lead">Выберите зону протезирования и&nbsp;получите<br>индивидуальное решение по&nbsp;протезу<br>и&nbsp;плану реабилитации.</p>
+      <div class="actions">
+        <button class="btn-primary" id="btn-start" type="button">Выбрать зону протезирования
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="btn-ghost" type="button">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="10.5" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 7h12M5 2v3M11 2v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Получить консультацию
+        </button>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">10+ лет</div><div class="cap">опыта команды</div></div>
+        <div class="stat"><div class="num">5 000+</div><div class="cap">пациентов</div></div>
+        <div class="stat"><div class="num">&gt;&nbsp;98%</div><div class="cap">удовлетворённости</div></div>
+      </div>
+    </section>
+
+    <!-- зона модели -->
+    <section class="stage" id="stage" aria-label="Интерактивная модель человека: выберите зону протезирования">
+
+      <div class="anatomy"><svg class="stage-svg" viewBox="175 0 310 806" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="holo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#a8b9cb"/><stop offset=".5" stop-color="#9dacbe"/><stop offset="1" stop-color="#9fb2c4"/>
+          </linearGradient>
+          <linearGradient id="holoFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#a4b5c7"/><stop offset=".86" stop-color="#9aacbe"/><stop offset="1" stop-color="#9aacbe" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="coreG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#cfd7e4" stop-opacity=".0"/>
+            <stop offset=".18" stop-color="#cfd7e4" stop-opacity=".75"/>
+            <stop offset=".75" stop-color="#cfd7e4" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#e5f6fa" stop-opacity="0"/>
+          </linearGradient>
+          <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#6f9cc0" stop-opacity=".62"/>
+            <stop offset=".55" stop-color="#7ba3c6" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#7ba3c6" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="feetGlow" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#c9f3fa" stop-opacity=".85"/>
+            <stop offset=".5" stop-color="#a3e5f2" stop-opacity=".45"/>
+            <stop offset="1" stop-color="#a3e5f2" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="glowC" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#aaedfa"/><stop offset="1" stop-color="#74cae3"/>
+          </linearGradient>
+          <filter id="soft8" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+          <filter id="soft3" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+        </defs>
+
+        <g id="figure" class="figure"></g>
+      </svg>
+        <div id="markers"></div>
+        <img class="zone-light" alt="" aria-hidden="true"><img class="zone-light" alt="" aria-hidden="true">
+      </div>
+
+      <!-- HUD -->
+      <div class="hud">
+        <div>Пациент: <b id="hud-patient">женщина</b></div>
+        <div>Режим: <b>подбор протеза</b></div>
+        <div class="hud-accent">Точность модели: 0,1&nbsp;мм</div>
+      </div>
+
+      <!-- переключатель типа пациента -->
+      <div class="switcher" role="group" aria-label="Тип пациента">
+        <div class="track" id="switcher">
+          <button class="sw-btn" type="button" data-type="male" aria-pressed="false">Мужчина</button>
+          <button class="sw-btn" type="button" data-type="female" aria-pressed="true">Женщина</button>
+          <button class="sw-btn" type="button" data-type="teen" aria-pressed="false" hidden>Подросток</button>
+          <button class="sw-btn" type="button" data-type="child" aria-pressed="false" hidden>Ребенок</button>
+        </div>
+      </div>
+
+      <!-- подписи зон -->
+      <div class="zone-labels" id="zone-labels"></div>
+
+      
+
+      <!-- карточка выбранной зоны -->
+      <div class="zone-card" id="zone-card" role="region" aria-live="polite" aria-label="Выбранная зона">
+        <div class="cap">Выбрана зона</div>
+        <h2 id="zc-title">Голень</h2>
+        <div class="zc-body">
+          <div>
+            <p id="zc-desc">Подбор и&nbsp;установка протеза голени с&nbsp;учётом анатомии, образа жизни и&nbsp;целей.</p>
+            <div class="zc-facts">
+              <div class="fact"><span class="ic"><svg width="13" height="13" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M7 3.8V7l2.2 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Срок подбора: 5–10&nbsp;дней</div>
+              <div class="fact"><span class="ic"><svg width="13" height="13" viewBox="0 0 14 14" fill="none"><rect x="1.5" y="2.5" width="11" height="9.5" rx="1.8" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 6h11M4.5 1.5v2.5M9.5 1.5v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>Реабилитация: от 2&nbsp;недель</div>
+              <div class="fact"><span class="ic"><svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M7 1.6 8.6 4.8l3.4.4-2.5 2.3.7 3.3L7 9.1l-3.2 1.7.7-3.3L2 5.2l3.4-.4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>Гарантия: до 3&nbsp;лет</div>
+            </div>
+          </div>
+          <div class="zc-proto" id="zc-proto"></div>
+        </div>
+        <button class="zc-cta" id="zc-cta" type="button"><span id="zc-cta-text">Подобрать протез голени</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- нижняя полоса -->
+  <footer class="services" aria-label="Этапы">
+    <div class="svc"><div class="head"><span class="ic"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 4.5C3 3.1 4.1 2 5.5 2S8 3.1 8 4.5 6.9 7 5.5 7 3 5.9 3 4.5Z" stroke="currentColor" stroke-width="1.4"/><path d="M1.5 13.5c.5-2.8 2.2-4.2 4-4.2s3.5 1.4 4 4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.5h3.5M12.75 2v3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span><h4>Первичная консультация</h4></div><p>Оценка состояния, целей и&nbsp;возможностей</p></div>
+    <div class="svc"><div class="head"><span class="ic"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 2.5C5 1.7 5.6 1 6.3 1s1.3.7 1.3 1.5S7 4 6.3 4 5 3.3 5 2.5Z" stroke="currentColor" stroke-width="1.3"/><path d="M6.3 4v3.5L4 11.5M6.3 7.5 8.5 11M3 14c2-1 5.5-1 7.5-2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span><h4 id="tech">Подбор протеза</h4></div><p>Моделирование, примерка, настройка</p></div>
+    <div class="svc"><div class="head"><span class="ic"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 9c1-1.6 2.4-2.4 4-2.4S9.5 7.4 10.5 9l-1.6 1.2c-.6-.8-1.4-1.2-2.4-1.2s-1.8.4-2.4 1.2L2.5 9Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="6.5" cy="5" r="1.6" stroke="currentColor" stroke-width="1.3"/><path d="M10.5 5.5l3 2M12 4l1 3.5M11 8.5l2.5 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span><h4 id="rehab">Школа ходьбы</h4></div><p>Обучение и&nbsp;адаптация к&nbsp;протезу</p></div>
+    <div class="svc"><div class="head"><span class="ic"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.8l5.5 2v4c0 3.4-2.3 5.6-5.5 6.4C4.8 13.4 2.5 11.2 2.5 7.8v-4l5.5-2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M5.5 8l1.8 1.8L10.5 6.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h4>Сервис</h4></div><p>Регулярное обслуживание и&nbsp;поддержка</p></div>
+  </footer>
+</div>
+
+<dialog id="consult"><form method="dialog"><h2>Консультация по подбору протеза</h2><p id="summary"></p><p>Демонстрационный экран. Запись в клинику пока не подключена.</p><button>Закрыть</button></form></dialog><script src="assets/configurator/light/zones.js"></script><script src="configurator-scene.js"></script></body></html>
