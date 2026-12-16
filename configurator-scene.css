@@ -1,15 +1,15 @@
 /* Onest, variable 100–900. Лицензия SIL OFL: assets/fonts/OFL.txt */
-@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-cyrillic-ext.woff2?v=078791e581b61282) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
-@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2?v=078791e581b61282) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-latin-ext.woff2?v=078791e581b61282) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-latin.woff2?v=078791e581b61282) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-cyrillic-ext.woff2?v=e8269fd79001de44) format("woff2");unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2?v=e8269fd79001de44) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-latin-ext.woff2?v=e8269fd79001de44) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Onest";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/onest-latin.woff2?v=e8269fd79001de44) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--font:"Onest",Arial,Helvetica,sans-serif;--button-teal:#004e58}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.15 var(--font);color:#142536;background:#d8e0ec}
 button,a{font:inherit;color:inherit;cursor:pointer}
 button{border:0}a{text-decoration:none}
 button:focus-visible,a:focus-visible{outline:3px solid #006b93;outline-offset:3px}
-.screen{width:1672px;height:941px;position:relative;margin:auto;background:#d9e2ec url(assets/configurator/stage.webp?v=078791e581b61282) center/100% 100% no-repeat}
+.screen{width:1672px;height:941px;position:relative;margin:auto;background:#d9e2ec url(assets/configurator/stage.webp?v=e8269fd79001de44) center/100% 100% no-repeat}
 .header,.nav,.actions,.stats,.svc .head,.fact,.zc-cta,.header-cta,.track{display:flex;align-items:center}
 .header{height:92px;padding:0 40px 0 44px;justify-content:space-between}
 .brand img{width:286px;display:block}.brand{padding-right:68px;position:relative}.brand:after{content:"";position:absolute;right:0;top:10px;height:29px;border-right:1px solid #aebaca}
@@ -55,9 +55,9 @@ dialog{max-width:min(420px,90vw);border:1px solid white;border-radius:18px;color
 @media(max-width:799px){.anatomy{mask:none}.anatomy::before{mask:var(--figure-mask) center/100% 100% no-repeat}.marker{width:44px;height:44px}}
 
 @media(min-width:800px){
- body{background:#d1d8e6 url(assets/configurator/stage-edge.png?v=078791e581b61282) left top/100% 1px repeat-y}
+ body{background:#d1d8e6 url(assets/configurator/stage-edge.png?v=e8269fd79001de44) left top/100% 1px repeat-y}
  .screen{--scene-shift:144px;overflow:clip;background-position:var(--scene-shift) 0}
- .screen::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--scene-shift);background:url(assets/configurator/stage.webp?v=078791e581b61282) left top/1672px 941px no-repeat;transform:scaleX(-1);pointer-events:none}
+ .screen::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--scene-shift);background:url(assets/configurator/stage.webp?v=e8269fd79001de44) left top/1672px 941px no-repeat;transform:scaleX(-1);pointer-events:none}
  .header{position:relative}
  .stage{position:absolute;inset:0;transform:translateX(var(--scene-shift));pointer-events:none}
  .stage button,.stage .zone-card{pointer-events:auto}
@@ -67,18 +67,17 @@ dialog{max-width:min(420px,90vw);border:1px solid white;border-radius:18px;color
 @media(prefers-reduced-motion:reduce){.zone-light{transition:none}}
 
 .situations {
-  padding: clamp(36px,2.5vw,56px) 4vw clamp(56px,5.4vw,108px);
+  padding: clamp(24px,1.8vw,40px) 3.15vw clamp(56px,5.7vw,110px);
   color: #101c35;
   background: radial-gradient(ellipse at 50% 85%,#caebf4,transparent 58%),linear-gradient(110deg,#e6effc,#daedf9);
   font-size: clamp(16px,1.31vw,25px);
   line-height: 1.36;
 }
 .situations :is(p,h2,h3,h4,ul) {margin:0}
-.situations-kicker {display:flex;align-items:center;gap:1.4em;font-size:.81em;font-weight:700;text-transform:uppercase;color:var(--button-teal)}
-.situations-kicker::before {content:"";width:2em;height:3px;background:currentColor}
-.situations h2 {margin:.38em 0 .24em;font-size:clamp(34px,3.2vw,64px);letter-spacing:-.045em;line-height:1.08}
+.situations-kicker {font-size:.81em;font-weight:700;text-transform:uppercase;color:var(--button-teal)}
+.situations h2 {margin:.22em 0 .24em;font-size:clamp(34px,3.2vw,64px);letter-spacing:-.045em;line-height:1.08}
 .situations-intro {max-width:49em}
-.situations-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;margin-top:1.9em}
+.situations-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.08vw;margin:1.8em .4vw 0 .8vw}
 .situation-card {
   display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:1.2em;
   padding:1.15em 2.15vw 1.4em;border:2px solid #ffffffbe;border-radius:1.6em;
@@ -93,13 +92,13 @@ dialog{max-width:min(420px,90vw);border:1px solid white;border-radius:18px;color
 .situation-card li::marker {color:#007980}
 .situation-answer {padding-top:.82em;border-top:1px solid #b8d3dd}
 .situation-answer h4 {margin-bottom:.24em;color:var(--button-teal)}
-.situation-action {display:flex;align-items:center;justify-content:space-between;gap:.45em;min-height:2.8em;padding:.55em .9em;border-radius:1em;background:#ffffffd9;color:#a23809;font-weight:600;letter-spacing:-.035em;text-align:left}
+.situation-action {display:flex;align-items:center;justify-content:space-between;gap:.45em;min-height:2.9em;margin-inline:-.55em;padding:.5em 1em;border-radius:1em;background:#ffffffd9;color:#aa400e;font-size:.95em;font-weight:600;letter-spacing:-.035em;text-align:left}
 .situation-action::after {content:"→";font-size:1.35em}
-.situation-featured .situation-action {background:#ff6026;color:#231610}
+.situation-featured .situation-action {background:#ff6026;color:white}
 .situation-action:hover {box-shadow:0 3px 12px #194a612b}
 @media(max-width:999px) {
   .situations {padding:40px max(16px,calc((100% - 620px)/2)) 48px}
-  .situations-grid {grid-template-columns:minmax(0,1fr)}
+  .situations-grid {grid-template-columns:minmax(0,1fr);margin-inline:0;gap:16px}
   .situation-card {grid-row:auto;grid-template-rows:auto;padding:22px;gap:18px}
   .situation-icon {width:52px;height:52px}
 }
