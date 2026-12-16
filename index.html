@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-cyrillic.woff2?v=7428738650ba128b" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-latin.woff2?v=7428738650ba128b" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-cyrillic.woff2?v=078791e581b61282" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-latin.woff2?v=078791e581b61282" crossorigin>
 <title>LIMB – конфигуратор протезирования</title>
-<link rel="stylesheet" href="configurator-scene.css?v=7428738650ba128b">
+<link rel="stylesheet" href="configurator-scene.css?v=078791e581b61282">
 </head>
 <body>
 <div class="screen">
 
   <!-- шапка -->
   <header class="header">
-    <div class="brand"><img src="assets/configurator/logo.webp?v=7428738650ba128b" alt="Limb – клиника протезирования"></div>
+    <div class="brand"><img src="assets/configurator/logo.webp?v=078791e581b61282" alt="Limb – клиника протезирования"></div>
     <nav class="nav" aria-label="Разделы">
       <a href="#about">О клинике</a><a href="#stage">Протезы</a><a href="#rehab">Реабилитация</a><a href="#tech">Технологии</a><a href="#consult">Контакты</a>
     </nav>
@@ -141,4 +141,44 @@
   </footer>
 </div>
 
-<dialog id="consult"><form method="dialog"><h2>Консультация по подбору протеза</h2><p id="summary"></p><p>Демонстрационный экран. Запись в клинику пока не подключена.</p><button>Закрыть</button></form></dialog><script src="assets/configurator/light/zones.js?v=7428738650ba128b"></script><script src="configurator-scene.js?v=7428738650ba128b"></script></body></html>
+<section class="situations" aria-labelledby="situations-title">
+  <p class="situations-kicker">Начнем с&nbsp;вашей ситуации</p>
+  <h2 id="situations-title">Какая помощь вам нужна?</h2>
+  <p class="situations-intro">Протез нужен впервые, пришло время замены или возникли вопросы с&nbsp;документами&nbsp;– поможем понять, что делать дальше.</p>
+  <div class="situations-grid">
+    <article class="situation-card">
+      <div>
+        <svg class="situation-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5H4v15h15v-8M10 14 21 3m-7 0h7v7"/></svg>
+        <h3>Подскажите, с&nbsp;чего начать</h3>
+        <p>Вам или вашему близкому впервые нужен протез. Пока непонятно, когда начинать подготовку, к&nbsp;кому обращаться и&nbsp;как все будет проходить.</p>
+      </div>
+      <div class="situation-answer"><h4>С&nbsp;чего начнем</h4>
+        <p>Обсудим вашу ситуацию, объясним этапы протезирования и&nbsp;подскажем, как подготовиться к&nbsp;встрече с&nbsp;протезистом.</p>
+      </div>
+      <button class="situation-action" type="button">Как проходит первое протезирование</button>
+    </article>
+    <article class="situation-card situation-featured">
+      <div>
+        <svg class="situation-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8a9 9 0 1 1 0 7m0-12v5h5"/></svg>
+        <h3>Повторное протезирование</h3>
+        <ul><li>Нужна замена протеза</li><li>Заканчивается срок действия сертификата</li><li>Некомфортно с&nbsp;текущим протезом</li></ul>
+      </div>
+      <div class="situation-answer"><h4>Что можем сделать</h4>
+        <p>Протезист оценит посадку и&nbsp;состояние изделия. Вместе разберемся, нужна&nbsp;ли настройка или стоит рассмотреть новый протез.</p>
+      </div>
+      <button class="situation-action" type="button">Обсудить замену или настройку</button>
+    </article>
+    <article class="situation-card situation-docs">
+      <div>
+        <svg class="situation-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l5 6v14H5zM14 2v7h6M8 13h8m-8 4h8"/></svg>
+        <h3>Помощь с&nbsp;документами</h3>
+        <p>Нужно оформить ИПРА, получить электронный сертификат или разобраться, что делать, если его суммы не&nbsp;хватает на&nbsp;нужный протез.</p>
+      </div>
+      <div class="situation-answer"><h4>С&nbsp;чем поможем</h4>
+        <p>Посмотрим имеющиеся документы, объясним порядок оформления и&nbsp;поможем подготовить необходимые обращения.</p>
+      </div>
+      <button class="situation-action" type="button">Разобраться с&nbsp;документами</button>
+    </article>
+  </div>
+</section>
+<dialog id="consult"><form method="dialog"><h2>Консультация по подбору протеза</h2><p id="summary"></p><p>Демонстрационный экран. Запись в клинику пока не подключена.</p><button>Закрыть</button></form></dialog><script src="assets/configurator/light/zones.js?v=078791e581b61282"></script><script src="configurator-scene.js?v=078791e581b61282"></script></body></html>
