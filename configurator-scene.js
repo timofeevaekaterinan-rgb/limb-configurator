@@ -179,10 +179,10 @@ function render(){
   const zone=ZONES.find(z=>z.id===selected);
   document.querySelector('#hud-patient').textContent=profiles[profile];
   document.querySelector('#zc-title').textContent=zone.name;
-  const ageText={teen:'для подростка с учетом роста и повседневной активности',child:'для ребенка с учетом роста и привычных занятий'};
-  document.querySelector('#zc-desc').textContent=`Подбор и установка протеза ${zone.word} ${ageText[profile] || 'с учетом анатомии, образа жизни и целей'}.`;
+  const ageText={teen:'для\u00A0подростка с\u00A0учетом роста и\u00A0повседневной активности',child:'для\u00A0ребенка с\u00A0учетом роста и\u00A0привычных занятий'};
+  document.querySelector('#zc-desc').textContent=`Подбор и\u00A0установка протеза ${zone.word} ${ageText[profile] || 'с\u00A0учетом анатомии, образа жизни и\u00A0целей'}.`;
   const facts = adultPoints[profile] && selected==='golen'
-    ? ['Срок подбора: 5–10 дней','Реабилитация: от 2 недель','Гарантия: до 3 лет']
+    ? ['Срок подбора: 5–10\u00A0дней','Реабилитация: от\u00A02\u00A0недель','Гарантия: до\u00A03\u00A0лет']
     : [`Профиль: ${profiles[profile].toLowerCase()}`,`Зона подбора: ${zone.name.toLowerCase()}`,'Подбор со специалистом'];
   document.querySelectorAll('.zc-facts .fact').forEach((el,i)=>{el.lastChild.textContent=facts[i]});
   const shin = selected === 'golen';
@@ -191,7 +191,7 @@ function render(){
   preview.alt = selected === 'bedro' ? 'Коленный модуль для протеза бедра' : `Пример протеза ${zone.word}`;
   if (!shin) preview.className = 'product-render';
   document.querySelector('#zc-proto').replaceChildren(preview);
-  document.querySelector('#zc-cta-text').textContent=`Подобрать протез ${zone.word}`;
+  document.querySelector('#zc-cta-text').textContent=`Подобрать протез\u00A0${zone.word}`;
   const [x,y]=points()[pointIndex];
   document.querySelector('#leader').setAttribute('points',`${679+x*251},${77+y*669} 927,546 953,546`);
 }
@@ -200,7 +200,7 @@ for(const button of document.querySelectorAll('.sw-btn'))button.onclick=()=>{pro
 for(const [i,el] of [...document.querySelectorAll('.svc')].entries()) el.style.setProperty('--icon',`url(${art}icon-${i+4}.webp)`);
 document.querySelector('#btn-start').onclick=()=>labels.children[ZONES.findIndex(z=>z.id===selected)].focus();
 for(const el of document.querySelectorAll('.header-cta,.btn-ghost,#zc-cta,a[href="#consult"]')) el.onclick=e=>{
-  e.preventDefault();document.querySelector('#summary').textContent=`${profiles[profile]} · ${ZONES.find(z=>z.id===selected).name}`;dialog.showModal();
+  e.preventDefault();document.querySelector('#summary').textContent=`${profiles[profile]}\u00A0·\u00A0${ZONES.find(z=>z.id===selected).name}`;dialog.showModal();
 };
 function fit(){document.querySelector('.screen').style.zoom=innerWidth<800?1:document.documentElement.clientWidth/1672}
 window.addEventListener('resize',fit);fit();render();
